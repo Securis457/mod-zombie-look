@@ -1,0 +1,22 @@
+[worldserver]
+
+########################################
+# Zombie Look module configuration
+########################################
+#
+#    ZombieLook.Enable
+#        Description: Let players turn zombie effects on and off with .zombie.
+#                     The character keeps its own model and gear; only visual
+#                     effects are added. Disabling this strips the effects from
+#                     players when they log in.
+#        Default:     1 - Enabled
+#                     0 - Disabled
+
+ZombieLook.Enable = 1
+
+#    ZombieLook.Auras
+#        Description: Space-separated spell IDs applied while the look is on.
+#                     They should be cosmetic auras with no gameplay effect.
+#        Default:     "41290 51201" (Disease Cloud, Cosmetic - Smoking Corpse)
+
+ZombieLook.Auras = "41290 51201"
